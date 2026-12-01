@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description: site.tagline,
   authors: [{ name: site.name }],
   icons: { icon: asset("/icon.svg") },
-  openGraph: { title: site.name, description: site.tagline, url: site.url, locale: "ar_SA", type: "website", images: [`${site.url}/og.png`] },
+  openGraph: { title: site.name, description: site.tagline, url: site.url, locale: "ar_SA", type: "website", images: [`${site.url}/og.png?v=2`] },
 };
 export const viewport: Viewport = { themeColor: "#263B32" };
 
