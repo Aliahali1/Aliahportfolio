@@ -27,7 +27,7 @@ export default function Home() {
           </div>
           <figure className="rise relative mx-auto w-64 sm:w-72" style={{ animationDelay: "0.15s" }}>
             <div aria-hidden="true" className="absolute -inset-4 -rotate-3 rounded-t-full rounded-b-3xl border border-gold" />
-            <img src={asset("/images/profile/portrait.webp")} alt={`صورة ${site.name}`} width={246} height={408} className="relative aspect-[246/408] w-full rounded-t-full rounded-b-3xl bg-[#0c1b34] object-cover" />
+            <img src={asset("/images/profile/portrait.webp")} alt={`صورة ${site.name}`} width={600} height={900} className="relative aspect-[2/3] w-full rounded-t-full rounded-b-3xl bg-[#14100f] object-cover" />
           </figure>
         </div>
       </section>

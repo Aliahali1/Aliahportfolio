@@ -40,16 +40,16 @@ export const specializations: { en: string; ar: string; text: string; icon: Icon
   { en: "Learning Experience Design", ar: "تصميم تجارب التعلم", icon: "route", href: "/projects/python-lessons/", text: "رحلات تعلم تتمحور حول المتعلمة: خطوات قصيرة وتغذية راجعة ومسار واضح." },
   { en: "Educational Technology", ar: "تقنيات التعليم", icon: "device", href: "/training/", text: "توظيف المنصات والأدوات الرقمية في التدريس والتقويم." },
   { en: "AI in Education", ar: "الذكاء الاصطناعي في التعليم", icon: "spark", href: "/projects/learning-unit/", text: "أدوات الذكاء الاصطناعي في إنتاج المحتوى والأنشطة ودعم التعلم الفردي." },
-  { en: "Gamification", ar: "التلعيب", icon: "game", href: "/projects/code-quest/", text: "مهمات وشارات ونقاط تخدم الهدف التعليمي وتحفّز على المحاولة." },
+  { en: "Gamification", ar: "التلعيب", icon: "game", href: "/projects/digital-skills-adventure/", text: "مهمات وشارات ونقاط تخدم الهدف التعليمي وتحفّز على المحاولة." },
   { en: "Learning Analytics", ar: "تحليلات التعلم", icon: "chart", href: "/projects/mastery-journey/", text: "قراءة نتائج التشخيص والتقويم لتحديد المهارات وتوجيه المعالجة." },
   { en: "Digital Learning", ar: "التعلم الرقمي", icon: "screen", href: "/projects/", text: "تجارب ويب تفاعلية تعمل من المتصفح دون تثبيت." },
   { en: "Educational Innovation", ar: "الابتكار التعليمي", icon: "bulb", href: "/innovation/", text: "مبادرات تمكّن المعلمات وتنشر ثقافة التعلم الرقمي." },
 ];
 
 export const milestones = [
-  { title: "الخبرة التعليمية", value: "+11 عامًا", text: "في التعليم للمرحلتين المتوسطة والثانوية، معلمة حاسب آلي.", href: "/profile/" },
+  { title: "الخبرة التعليمية", value: "12 سنة", text: "في التعليم للمرحلتين المتوسطة والثانوية، معلمة حاسب آلي.", href: "/profile/" },
   { title: "المؤهلات العلمية", value: "ماجستير", text: "في التعليم (القيادة والإدارة التربوية)، وبكالوريوس علوم الحاسب الآلي.", href: "/profile/" },
   { title: "التدريب", value: "مدربة", text: "متعاونة مع المعهد الوطني للتطوير المهني التعليمي وتعليم مكة المكرمة.", href: "/training/" },
-  { title: "المشاريع الرقمية", value: "6", text: "تجارب ومشاريع تعليمية، منها نموذج أولي قيد التطوير.", href: "/projects/" },
+  { title: "المشاريع الرقمية", value: "7", text: "تجارب ومشاريع تعليمية رقمية.", href: "/projects/" },
   { title: "المبادرات", value: "معلمة رقمية", text: "مبادرة لتمكين المعلمين والمعلمات تقنيًا نحو تعليم رقمي فعال.", href: "/innovation/" },
 ];
