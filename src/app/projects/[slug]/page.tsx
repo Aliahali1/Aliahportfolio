@@ -5,6 +5,7 @@ import Gallery from "@/components/Gallery";
 import ProjectCard from "@/components/ProjectCard";
 import { getProject, projects } from "@/data/projects";
 import { pageMeta } from "@/lib/meta";
+import { asset } from "@/lib/asset";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -60,6 +61,7 @@ export default async function ProjectPage({ params }: Props) {
             <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{p.stages.map((x, i) => <li key={x} className="card flex items-start gap-3 !p-4"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-forest text-sm text-gold">{i + 1}</span><span>{x}</span></li>)}</ol>
           </Block>
         )}
+        {p.video && <Block title="الفيديو التعريفي"><video controls preload="none" playsInline poster={asset(p.video.poster)} className="w-full max-w-4xl rounded-2xl border border-forest/15 bg-black" aria-label={p.video.title}><source src={asset(p.video.src)} type="video/mp4" /></video></Block>}
         {p.gallery.length > 0 && <Block title="من مشاهد التجربة"><Gallery items={p.gallery.map((g) => ({ ...g, caption: g.alt }))} cols="sm:grid-cols-2 lg:grid-cols-4" /></Block>}
         {p.evidence.length > 0 && <Block title="الشواهد البصرية"><Gallery items={p.evidence} /></Block>}
         {p.outcomes.length > 0 && <Block title="النتائج والأثر"><List items={p.outcomes} />{p.outcomesNote && <p className="mt-4 max-w-3xl text-sm text-muted">{p.outcomesNote}</p>}</Block>}

@@ -28,3 +28,8 @@ export const memberships = [
 ];
 
 export const languages = ["العربية: اللغة الأم", "الإنجليزية"];
+
+export const membershipCards = [
+  { src: "/images/certificates/membership-jasm.webp", alt: "بطاقة العضوية العاملة في الجمعية السعودية العلمية للمعلم (جسم)", caption: "الجمعية السعودية العلمية للمعلم (جسم)", meta: "عضوية عاملة · من 26/11/2024 إلى 27/11/2027" },
+  { src: "/images/certificates/membership-mct.webp", alt: "بطاقة العضوية الذهبية في مجتمع فريق مايكروسوفت الإبداعي", caption: "مجتمع فريق مايكروسوفت الإبداعي", meta: "بطاقة عضوية ذهبية · عضوة بفريق" },
+];

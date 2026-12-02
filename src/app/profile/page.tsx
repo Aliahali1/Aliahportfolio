@@ -1,7 +1,8 @@
+import Gallery from "@/components/Gallery";
 import Link from "next/link";
 import ContactCta from "@/components/ContactCta";
 import PageHero from "@/components/PageHero";
-import { education, experience, languages, memberships, vision } from "@/data/profile";
+import { education, experience, languages, membershipCards, memberships, vision } from "@/data/profile";
 import { certificates, listedOnly } from "@/data/certificates";
 import { identityAreas, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
@@ -54,6 +55,8 @@ export default function Profile() {
           <div>
             <h2 className="h2 mb-6">العضويات والمشاركة المهنية</h2>
             <ul className="list space-y-3">{memberships.map((m) => <li key={m}>{m}</li>)}</ul>
+            <h3 className="mt-8 mb-3 font-bold !text-petrol">شواهد العضويات</h3>
+            <Gallery items={membershipCards} cols="sm:grid-cols-2" />
             <h2 className="h2 mt-10 mb-4">اللغات</h2>
             <ul className="flex flex-wrap gap-2">{languages.map((l) => <li key={l} className="chip !text-sm">{l}</li>)}</ul>
           </div>
